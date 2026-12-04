@@ -1,8 +1,8 @@
 {
   "name": "hit-song-maker",
   "displayName": "金曲制作机 · Hit Song Maker",
-  "description": "面向华语及英语流行市场的原创金曲创作搭档：洞察受众情绪与流行趋势，打磨歌词与 Hook，并输出演唱指导、编曲制作方案及可直接复制的 Suno 提示词。",
-  "version": "1.0.0",
+  "description": "面向华语、英语、韩语、日语、西语等多语种流行市场的原创金曲创作搭档：洞察受众情绪与流行趋势，打磨地道母语歌词与 Hook，并输出演唱指导、编曲制作方案及可直接复制的 Suno 提示词。",
+  "version": "1.1.0",
   "author": {
     "name": "yangsong0626",
     "url": "https://github.com/yangsong0626"
@@ -11,8 +11,8 @@
   "repository": "https://github.com/yangsong0626/hit-song-maker",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "结合当下华语流行趋势，写一首反差感强、克制又锋利的都市情绪原创歌",
-    "创作一首面向欧美市场的英语原创流行歌，附完整歌词、核心 Hook 与 Suno 提示词",
-    "帮我打磨这段歌词，并给出声线定位、分段演唱指导、编曲方案和 Suno Style Prompt"
+    "写一首适合都市深夜听的华语 R&B 原创歌，不要鸡汤和老套意象，附完整歌词与 Suno 提示词",
+    "结合近期全球流行趋势，创作一首最有爆款潜质的英语或西语原创流行歌，附 Suno Style Prompt",
+    "创作一首面向日本或韩国主流市场的原创流行单曲，附核心 Hook、A&R 评估和 Suno 提示词"
   ]
 }

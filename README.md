@@ -1,15 +1,32 @@
-# 金曲制作机 · Hit Song Maker
+# 金曲制作机 · Hit Song Maker (`v2.0.0`)
 
-面向 **华语 / 英语 / 韩语 / 日语 / 西语** 等多语种流行市场的原创音乐创作插件（Antigravity Plugin / Agent Skill），集成了 A&R 市场洞察、地道母语词曲创作、声乐指导、编曲制作与 Suno 提示词工程。
+面向 **华语 / 英语 / 韩语 / 日语 / 西语** 等多语种流行市场的原创音乐创作插件（Antigravity Plugin / Agent Skill），将 **音乐理论作曲思维（和声色彩、旋律轮廓、律动口袋、动态编曲）** 与 **A&R 流行市场洞察、Suno 声学转译工程** 融合为一，兼顾高音乐性与大众传唱度。
 
-## 包含内容
+## 核心能力
 
-- **Skill (`hit-song-maker`)**：
-  - **多语种母语化创作**：支持华语、英语、韩语、日语、西语等市场原创，遵循各语种真实口语、韵律与流行结构，拒绝翻译腔与陈词滥调。
-  - **市场与情绪洞察**：按需检索华语、欧美、韩国、日本、拉美等市场最新榜单与流媒体趋势，区分数据事实与创作判断。
-  - **原创歌词与诚实 A&R 自检**：注重具体意象、情绪弧线、Hook 记忆点与可唱性，主动指出旋律与制作风险。
-  - **声乐与编曲制作方案**：提供声线定位、分段唱法、BPM、乐器动态布局与混音质感建议。
-  - **Suno 提示词工程**：输出干净、可直接复制的英文 Style Prompt（含多版本方向）与独立结构化歌词区。
+- **80% 流行骨架 + 20% 音乐惊喜**：内置分风格和声色板（模态借用 `IV -> iv`、`bVI/bVII`、延伸音 7/9/11、固定低音蓄力、副属与经过减七和弦、克制转调），告别平庸口水歌，同时避免晦涩炫技。
+- **词曲同步与音区工程**：先定音区阶梯（Verse → Pre-Chorus → Chorus 开口元音大跳）、节奏疏密反差与标志性器乐动机（Signature Riff），再落笔写词。
+- **双轨输出（给人 × 给 Suno）**：
+  - 给创作者 / DAW / 乐手：清晰呈现调式、和声进行、旋律跳进、律动 Pocket 与频段动态蓝图；
+  - 给 Suno：自动将乐理转译为高执行率的英文声学 Style Prompt + 轻量歌词动态标签与括号和声。
+- **多语种母语化原创**：覆盖华语、英语、韩语、日语、西语五大市场，遵循各语种真实口语、韵律与流行结构，拒绝翻译腔与陈词滥调。
+- **双维 A&R 诚实自检**：同时审视“词曲流行传播度”与“音乐性/可唱性风险”，不吹嘘爆款。
+
+## 目录结构（Progressive Disclosure）
+
+```text
+hit-song-maker/
+├── plugin.json
+├── README.md
+├── LICENSE
+├── assets/logo.svg
+└── skills/hit-song-maker/
+    ├── SKILL.md                                # 精炼主流程与双维 A&R 规则
+    └── references/
+        ├── harmony_and_melody.md               # 分曲风和声色板、借用和弦/转调、旋律与词曲咬合
+        ├── groove_and_arrangement.md           # 律动 Pocket、器乐动机、频段留白与动态能量曲线
+        └── suno_theory_translation.md          # 乐理 → Suno 声学词典与元标签牵引指南
+```
 
 ## 安装方式
 
@@ -44,16 +61,16 @@ git clone https://github.com/yangsong0626/hit-song-maker.git .agents/plugins/hit
 npx skills add yangsong0626/hit-song-maker
 ```
 
-或直接复制 `skills/hit-song-maker/SKILL.md` 到对应工具的 skills 目录。
+或直接复制 `skills/hit-song-maker/` 整个目录（含 `SKILL.md` 与 `references/`）到对应工具的 skills 目录。
 
 ## 使用方法
 
-安装完成后，在对话中直接输入 `/hit-song-maker` 触发，或直接描述你的创作需求：
+安装完成后，在对话中直接输入 `/hit-song-maker` 触发：
 
-- 「`/hit-song-maker` 写一首适合都市深夜听的华语 R&B 原创歌，不要鸡汤和老套意象，给我完整歌词和 Suno 提示词」
+- 「`/hit-song-maker` 写一首兼具爵士和声高级感与高传唱度的华语都市流行歌，附音乐理论蓝图、完整歌词与 Suno 提示词」
 - 「`/hit-song-maker` 结合当下全球流行趋势，写一首最有爆款潜质的英语或西语流行单曲」
 - 「`/hit-song-maker` 写一首适合日本主流流媒体榜单的疾走感 J-Pop Rock，附 Suno Style Prompt」
-- 「`/hit-song-maker` 这段副歌感觉太俗套了，帮我做一次 A&R 诊断并重写，同时给出演唱和编曲建议」
+- 「`/hit-song-maker` 这段副歌和声和词都太套路了，帮我做一次词曲与乐理双维诊断并重写」
 
 ## 开源协议
 

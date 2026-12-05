@@ -2,7 +2,7 @@
   "name": "hit-song-maker",
   "displayName": "金曲制作机 · Hit Song Maker",
   "description": "面向华语、英语、韩语、日语、西语等多语种流行市场的原创金曲创作搭档：融合音乐理论（和声色彩、旋律轮廓、律动口袋与动态编曲）和流行趋势洞察，输出地道母语歌词、作曲制作蓝图与经声学转译的高命中 Suno 提示词。",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "author": {
     "name": "yangsong0626",
     "url": "https://github.com/yangsong0626"

@@ -13,11 +13,13 @@ description: 金曲制作机。面向华语、英语、韩语、日语、西语�
 
 ## 按需加载的专业参考手册（Progressive Disclosure）
 
-在涉及深度作曲、高音乐性编排、高诗意炼字、突破 AI 套路或需要拉高 Suno 出品上限时，按需阅读以下参考手册：
+在涉及深度作曲、精确配器音色、高诗意炼字、流行文化场景定位、突破 AI 套路或需要拉高 Suno 出品上限时，按需阅读以下参考手册：
 - **现代歌词诗学、精炼炼字与意象**：[poetics_and_imagery.md](./references/poetics_and_imagery.md)
 - **人类顶级词曲高级技法（打破 AI 模板）**：[human_craft_techniques.md](./references/human_craft_techniques.md)
-- **和声色板、旋律轮廓与词曲咬合**：[harmony_and_melody.md](./references/harmony_and_melody.md)
+- **和声色板、调式旋律与真人气口**：[harmony_and_melody.md](./references/harmony_and_melody.md)
+- **乐器音色性格与配器避坑**：[instruments_and_timbre.md](./references/instruments_and_timbre.md)
 - **律动口袋、器乐动机与动态编曲**：[groove_and_arrangement.md](./references/groove_and_arrangement.md)
+- **流行文化、听歌场景与跨语种审美**：[pop_culture_and_contexts.md](./references/pop_culture_and_contexts.md)
 - **乐理 → Suno 听感转译指南**：[suno_theory_translation.md](./references/suno_theory_translation.md)
 
 ## 核心创作原则
@@ -53,9 +55,9 @@ description: 金曲制作机。面向华语、英语、韩语、日语、西语�
 
 ### 第一步：确定创作核心与音乐蓝图
 简要确定：
-- 目标市场、语言、受众与真实情绪切口；
+- **目标市场、语言、核心听歌场景**（通勤/开车/KTV/短视频自然切片/影视配乐/全场景破圈）与真实情绪切口（兼顾多层情绪投射，严守反廉价热梗红线）；
 - 核心矛盾或反常识观察、歌名及一句话概念；
-- **音乐蓝图**：曲风融合、BPM、拍号、律动 Pocket、建议调性/调式、核心和声进行与 1–2 个“音乐惊喜点”（借用和弦 / 经过减七 / 固定低音 / 转调等）、以及 2–4 小节的标志性器乐动机（Signature Riff）。
+- **音乐与乐器蓝图**：曲风融合、BPM、拍号（4/4、6/8、3/4 等）、律动 Pocket、建议调性/调式、核心和声进行与 1–2 个“音乐惊喜点”、**精确乐器音色选型与频段避让**（如 Felt Piano vs. Grand Piano、Rhodes vs. Wurlitzer、平卷弦贝斯、箫与笛精确区分），以及 2–4 小节标志性器乐动机（Signature Riff）。
 
 如果关键信息缺失但可以合理判断，直接采用创意默认值，不要用长问卷打断创作。
 
